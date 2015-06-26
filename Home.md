@@ -12,6 +12,8 @@ https://atlas.hashicorp.com/minimal/boxes/trusty64
 
 64-bit Ubuntu Trusty (14.04.2 LTS) 397MB
 
+*or* use [vagrantbox](https://github.com/jonatanblue/vagrantbox) to provision a server (with Ansible installed and configured).
+
 ###Subtasks:
 * Install vagrant. Need to make sure it's a recent version
 * Basic vagrant instructions: `init`,`up`, `destroy` etc
